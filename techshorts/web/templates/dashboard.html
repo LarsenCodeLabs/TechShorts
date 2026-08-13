@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07111c">
+    <meta name="description" content="TechShorts AI production command center">
+    <title>TechShorts AI // Command Center</title>
+    <link rel="stylesheet" href="/static/app.css">
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to command center</a>
+    <div class="ambient-grid" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="TechShorts AI home">
+          <span class="brand-cube" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="brand-copy"><strong>TECHSHORTS</strong><small>AI PRODUCTION OS</small></span>
+        </a>
+        <nav class="nav-list">
+          <a class="nav-link is-active" href="#overview"><span aria-hidden="true">⌁</span><em>Overview</em></a>
+          <a class="nav-link" href="#pipeline"><span aria-hidden="true">⌬</span><em>Pipeline</em></a>
+          <a class="nav-link" href="#queue"><span aria-hidden="true">≡</span><em>Content queue</em></a>
+          <a class="nav-link" href="#systems"><span aria-hidden="true">◫</span><em>Systems</em></a>
+          <a class="nav-link" href="#models"><span aria-hidden="true">◇</span><em>Model routing</em></a>
+        </nav>
+        <div class="sidebar-foot">
+          <span class="environment"><i></i>{{ app_env | upper }}</span>
+          <button class="icon-button" id="open-style" type="button" aria-label="View Style Bible" title="View Style Bible">S</button>
+        </div>
+      </aside>
+
+      <main class="main" id="main-content">
+        <header class="topbar" id="top">
+          <div>
+            <p class="eyebrow">LARSEN CODE LABS // PRODUCTION CONTROL</p>
+            <h1>Command Center</h1>
+          </div>
+          <div class="topbar-actions">
+            <span class="sync-state" id="sync-state"><i></i><span>Synchronizing</span></span>
+            <button class="button button-secondary" id="open-calendar" type="button"><span aria-hidden="true">▦</span> Build schedule</button>
+            <button class="button button-primary" id="open-create" type="button"><span aria-hidden="true">＋</span> New production</button>
+          </div>
+        </header>
+
+        <section class="mode-banner mode-offline" id="mode-banner" aria-labelledby="mode-title">
+          <div class="mode-icon" aria-hidden="true">⌁</div>
+          <div class="mode-copy">
+            <p class="eyebrow">ACTIVE PUBLISHING PROTOCOL</p>
+            <h2 id="mode-title">OFFLINE — NO AUTOMATIC PUBLISHING</h2>
+            <p id="mode-description">Finished packages are validated and exported locally. Platform dispatch is technically blocked.</p>
+          </div>
+          <label class="mode-control" for="publishing-mode">
+            <span>Operating mode</span>
+            <select id="publishing-mode">
+              <option value="OFFLINE">Offline / export</option>
+              <option value="APPROVAL_REQUIRED">Approval required</option>
+              <option value="AUTOMATIC">Automatic</option>
+            </select>
+          </label>
+        </section>
+
+        <section id="overview" aria-labelledby="overview-title">
+          <div class="section-heading">
+            <div><p class="eyebrow">LIVE OPERATIONS</p><h2 id="overview-title">Production pulse</h2></div>
+            <p id="last-updated">Awaiting first telemetry packet</p>
+          </div>
+          <div class="metrics-grid" id="metrics-grid" aria-live="polite">
+            <article class="metric-card metric-primary"><span>Jobs today</span><strong>—</strong><small>Local production date</small></article>
+            <article class="metric-card"><span>Queued</span><strong>—</strong><small>Pre-render stages</small></article>
+            <article class="metric-card"><span>Running</span><strong>—</strong><small>Active worker leases</small></article>
+            <article class="metric-card"><span>Awaiting approval</span><strong>—</strong><small>Operator decision</small></article>
+            <article class="metric-card"><span>Scheduled</span><strong>—</strong><small>Future dispatches</small></article>
+            <article class="metric-card"><span>Failed</span><strong>—</strong><small>Needs intervention</small></article>
+          </div>
+        </section>
+
+        <section class="panel pipeline-panel" id="pipeline" aria-labelledby="pipeline-title">
+          <div class="panel-heading">
+            <div><p class="eyebrow">STATE MACHINE</p><h2 id="pipeline-title">Production pipeline</h2></div>
+            <span class="panel-meta">IDEMPOTENT // LEASED</span>
+          </div>
+          <ol class="pipeline-flow" id="pipeline-flow">
+            <li data-stage="IDEA,RESEARCH"><span>01</span><div><strong>Ideas</strong><small>— queued</small></div></li>
+            <li data-stage="HOOK"><span>02</span><div><strong>Hooks</strong><small>— ranked</small></div></li>
+            <li data-stage="SCRIPT"><span>03</span><div><strong>Scripts</strong><small>— drafted</small></div></li>
+            <li data-stage="REVIEW"><span>04</span><div><strong>Review</strong><small>— gated</small></div></li>
+            <li data-stage="READY_TO_RENDER,RENDERING,COMPOSITING"><span>05</span><div><strong>Rendering</strong><small>— active</small></div></li>
+            <li data-stage="SEO,READY"><span>06</span><div><strong>Ready</strong><small>— packaged</small></div></li>
+            <li data-stage="SCHEDULED"><span>07</span><div><strong>Scheduled</strong><small>— waiting</small></div></li>
+            <li data-stage="PUBLISHING,PUBLISHED,EXPORTED"><span>08</span><div><strong>Delivered</strong><small>— complete</small></div></li>
+          </ol>
+        </section>
+
+        <div class="content-layout">
+          <section class="panel queue-panel" id="queue" aria-labelledby="queue-title">
+            <div class="panel-heading">
+              <div><p class="eyebrow">CONTENT OPERATIONS</p><h2 id="queue-title">Production queue</h2></div>
+              <div class="queue-filters" aria-label="Filter jobs">
+                <button type="button" class="filter is-active" data-filter="ALL">All</button>
+                <button type="button" class="filter" data-filter="ACTIVE">Active</button>
+                <button type="button" class="filter" data-filter="FAILED">Failed</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Production</th><th>Stage</th><th>Schedule</th><th><span class="sr-only">Actions</span></th></tr></thead>
+                <tbody id="jobs-table">
+                  <tr><td colspan="4" class="empty-state">Loading production ledger…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <aside class="right-rail" id="systems" aria-label="System status">
+            <section class="panel systems-panel">
+              <div class="panel-heading compact"><div><p class="eyebrow">READINESS</p><h2>Systems</h2></div></div>
+              <ul class="system-list" id="system-list">
+                <li><span><i></i>OpenAI</span><strong>Checking</strong></li>
+                <li><span><i></i>YouTube</span><strong>Checking</strong></li>
+                <li><span><i></i>TikTok</span><strong>Checking</strong></li>
+                <li><span><i></i>Worker</span><strong>Checking</strong></li>
+                <li><span><i></i>FFmpeg</span><strong>Checking</strong></li>
+              </ul>
+              <div class="next-event"><span>Next publication</span><strong id="next-scheduled">None scheduled</strong></div>
+              <div class="connection-actions">
+                <a class="button button-ghost" href="/oauth/youtube/start">Connect YouTube</a>
+                <a class="button button-ghost" href="/oauth/tiktok/start">Connect TikTok</a>
+              </div>
+            </section>
+
+            <section class="panel style-panel">
+              <img src="/brand/style-frame.png" alt="Active Style Frame showing a cyan technical-glass cube over a blueprint grid">
+              <div><p class="eyebrow">VISUAL IDENTITY</p><h2>Tech Shorts / v1</h2><p id="style-status">Loading Style Bible…</p></div>
+              <button type="button" class="text-button" id="open-style-secondary">Inspect active rules <span aria-hidden="true">→</span></button>
+            </section>
+          </aside>
+        </div>
+
+        <section class="panel models-panel" id="models" aria-labelledby="models-title">
+          <div class="panel-heading"><div><p class="eyebrow">CONFIGURATION MAP</p><h2 id="models-title">Model routing</h2></div><span class="panel-meta">ENVIRONMENT CONTROLLED</span></div>
+          <div class="model-grid" id="model-grid"><p class="empty-state">Loading routes…</p></div>
+        </section>
+      </main>
+    </div>
+
+    <dialog class="modal" id="create-dialog" aria-labelledby="create-title">
+      <form method="dialog" class="dialog-shell" id="create-form">
+        <header><div><p class="eyebrow">NEW PRODUCTION</p><h2 id="create-title">Start with one sharp idea</h2></div><button class="icon-button dialog-close" type="button" aria-label="Close">×</button></header>
+        <div class="dialog-body">
+          <label class="field"><span>Topic</span><textarea id="create-topic" required minlength="2" maxlength="240" rows="3" placeholder="Why the first web page had no images"></textarea><small>Specific ideas produce stronger hooks and visual metaphors.</small></label>
+          <div class="field-row">
+            <label class="field"><span>Category</span><select id="create-category"><option value="TECH_HISTORY">Tech history</option><option value="PROGRAMMING">Programming</option><option value="ARTIFICIAL_INTELLIGENCE">Artificial intelligence</option><option value="WEB_DEVELOPMENT">Web development</option><option value="WEB_DESIGN">Web design</option><option value="TECH_FACTS">Tech facts</option></select></label>
+            <label class="field"><span>Schedule (optional)</span><input id="create-schedule" type="datetime-local"></label>
+          </div>
+        </div>
+        <footer><button class="button button-secondary dialog-close" type="button">Cancel</button><button class="button button-primary" type="submit">Queue production</button></footer>
+      </form>
+    </dialog>
+
+    <dialog class="modal" id="calendar-dialog" aria-labelledby="calendar-title">
+      <form method="dialog" class="dialog-shell" id="calendar-form">
+        <header><div><p class="eyebrow">CONTENT CALENDAR</p><h2 id="calendar-title">Build a production run</h2></div><button class="icon-button dialog-close" type="button" aria-label="Close">×</button></header>
+        <div class="dialog-body">
+          <div class="field-row three">
+            <label class="field"><span>Start date</span><input id="calendar-start" type="date" required></label>
+            <label class="field"><span>Days</span><input id="calendar-days" type="number" min="1" max="90" value="7" required></label>
+            <label class="field"><span>Posts / day</span><input id="calendar-posts" type="number" min="1" max="12" value="2" required></label>
+          </div>
+          <label class="field"><span>Posting windows</span><input id="calendar-windows" value="09:30, 17:30" required><small>24-hour local times, comma separated. Provide one per daily post.</small></label>
+          <fieldset class="field categories"><legend>Category rotation</legend><label><input type="checkbox" value="TECH_HISTORY" checked> Tech history</label><label><input type="checkbox" value="PROGRAMMING" checked> Programming</label><label><input type="checkbox" value="ARTIFICIAL_INTELLIGENCE" checked> AI</label><label><input type="checkbox" value="WEB_DEVELOPMENT" checked> Web dev</label><label><input type="checkbox" value="WEB_DESIGN" checked> Web design</label><label><input type="checkbox" value="TECH_FACTS" checked> Facts</label></fieldset>
+          <label class="field"><span>Optional topic seeds</span><textarea id="calendar-topics" rows="5" placeholder="One topic per line. Empty slots are generated autonomously."></textarea></label>
+        </div>
+        <footer><button class="button button-secondary dialog-close" type="button">Cancel</button><button class="button button-primary" type="submit">Create schedule</button></footer>
+      </form>
+    </dialog>
+
+    <dialog class="modal modal-wide" id="job-dialog" aria-labelledby="job-title">
+      <div class="dialog-shell">
+        <header><div><p class="eyebrow" id="job-eyebrow">PRODUCTION RECORD</p><h2 id="job-title">Loading…</h2></div><button class="icon-button dialog-close" type="button" aria-label="Close">×</button></header>
+        <div class="dialog-body job-detail" id="job-detail"><p class="empty-state">Loading production record…</p></div>
+        <footer class="job-actions" id="job-actions"></footer>
+      </div>
+    </dialog>
+
+    <dialog class="modal modal-wide" id="style-dialog" aria-labelledby="style-title">
+      <div class="dialog-shell">
+        <header><div><p class="eyebrow">PERSISTENT VISUAL IDENTITY</p><h2 id="style-title">Active Style Bible</h2></div><button class="icon-button dialog-close" type="button" aria-label="Close">×</button></header>
+        <div class="dialog-body style-detail"><div class="style-reference"><img src="/brand/style-frame.png" alt="TechShorts Style Frame"><img src="/brand/grid-plate.png" alt="TechShorts Grid Plate"></div><pre id="style-content">Loading…</pre></div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>

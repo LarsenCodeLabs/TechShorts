@@ -1,0 +1,38 @@
+services:
+  web:
+    build: .
+    env_file: .env
+    command: ["techshorts", "serve", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "8000:8000"
+    volumes:
+      - techshorts-data:/app/data
+      - techshorts-media:/app/media
+      - techshorts-exports:/app/exports
+      - techshorts-remotion:/app/video/public/generated
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+
+  worker:
+    build: .
+    env_file: .env
+    command: ["techshorts", "worker"]
+    volumes:
+      - techshorts-data:/app/data
+      - techshorts-media:/app/media
+      - techshorts-exports:/app/exports
+      - techshorts-remotion:/app/video/public/generated
+    restart: unless-stopped
+    depends_on:
+      web:
+        condition: service_healthy
+
+volumes:
+  techshorts-data:
+  techshorts-media:
+  techshorts-exports:
+  techshorts-remotion:

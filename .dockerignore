@@ -1,0 +1,13 @@
+.git
+.venv
+.env
+.env.local
+node_modules
+data
+media
+exports
+.pytest_cache
+.ruff_cache
+.mypy_cache
+*.pyc
+__pycache__

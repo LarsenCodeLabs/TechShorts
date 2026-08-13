@@ -1,0 +1,74 @@
+LARSEN CODE LABS: TECHNICAL DOCUMENTARY STYLE BIBLE
+Comprehensive Visual Identity and Design System for "One Fact"
+
+1. ARCHITECTURAL CORE: THE ENVIRONMENTS
+The Navy Void (Primary Space)
+Every frame exists within an infinite, non-reflective vacuum of deep navy space. The background is not a flat solid color, but a mathematically calculated radial falloff that dissolves into absolute darkness at the margins.
+
+Void Core Color: Deepest navy-charcoal (#0B1623 / RGB: 11, 22, 35).
+Marginal Falloff: Absolute dark-mode black (#050B11 / RGB: 5, 11, 17).
+Luminous Blueprint Grid Plane
+An infinite technical blueprint grid grounds all floating subjects, receding smoothly toward a low-lying horizon positioned exactly 25% from the bottom of the frame.
+
+Grid Color: Pale, low-opacity electric cyan (#00D9FF at 15% opacity).
+Grid Scale: Dense, micro-subdivisions (representing millimeter scale), giving the space a massive, engineered sense of scale.
+Horizon Treatment: The grid fades seamlessly into the background void before reaching the horizon line using a soft volumetric gradient. No sharp horizon lines are permitted.
+2. MATERIALITY & OPTICAL RULES
+Hero Subject Composition
+All objects are constructed from a single material family: Translucent Matte Technical Glass with integrated electro-luminescent edges.
+
+Surface Texture: Satiny, frosted, non-glossy matte texture. It does not reflect the surrounding environment but diffuses internal light softly.
+Refraction Index: Extremely low refraction (looks like aerospace-grade quartz). Objects behind are visible but diffused with a subtle, smoky distortion.
+The Wireframe Edge: Every physical boundary and edge of the object is defined by a razor-sharp, glowing electric cyan (#00D9FF) wireframe vector line.
+Volumetric Core Glow: The interior of the translucent glass contains a soft, self-illuminated indigo inner light (#6366F1) that pools inside the thickest parts of the geometry, creating high three-dimensional contrast.
+3. ILLUMINATION THEORY & CHROMATIC RANGE
+The Dual-Source Lighting System
+Primary Key Light: A razor-sharp, directional cyan rim light (#00D9FF) positioned in the upper-left quadrant. This light catches the top-left edges of the matte glass subjects, emphasizing structure and texture.
+Secondary Fill Light: A highly diffused, low-intensity indigo fill light (#6366F1) positioned in the lower-right quadrant. This ensures shadows are rich and saturated, never truly gray.
+Contrast Profile: Extremely high contrast ratios. Deep, velvety blacks are preserved across 60% of the frame, allowing the self-illuminating subjects to emerge dramatically from the darkness.
+4. CINEMATOGRAPHY & CAMERA BEHAVIOR
+Lens Specifications
+Focal Length: Extreme macro lenses (e.g., 90mm technical macro) with an ultra-shallow depth of field.
+Focus Behavior: The point of focus is always razor-sharp on a critical detail, while foreground and background elements dissolve into smooth, creamy, indigo-tinged bokeh.
+Analogue Atmosphere: A subtle, uniform, high-frequency analogue film grain overlay mimics premium archival documentary film. Underneath, a faint pattern of horizontal scanlines simulates the crisp phosphor layout of a professional CRT broadcast monitor.
+Camera Motion
+The Golden Rule: The camera is 100% stable. Absolutely no handheld shaking, vibrating, or organic drifting is allowed.
+Allowed Movement: A slow, continuous, linear 5% push-in directly along the camera's Z-axis. No panning, no orbiting, and no whip pans are permitted.
+5. CHOREOGRAPHY & MOTION ARCHITECTURE
+Assembly (Snappy and Mechanical)
+Objects do not simply appear; they build themselves dynamically using a snappy, computerized sequence:
+
+Tracer Phase (Frames 1-15): A brilliant cyan tracer point races along the geometric lines, drawing the wireframe skeleton of the subject first.
+Volumetric Infusion (Frames 16-45): The frosted matte glass surfaces quickly fill in behind the wireframe, starting from the center of gravity and expanding outward.
+Luminescent Settle (Frames 46-60): The inner indigo glow slowly pools inside the glass, reaching full illumination with a short, mechanical snap.
+Pacing & The Resolve Hold
+All animations utilize sharp, linear keyframes with brief dampening at the very end. Motion must feel engineered and mechanical, never organic or biological.
+The Resolve Hold (Final 2 Seconds): At the 8.0-second mark of a 10-second sequence, the hero object settles into its final position in the lower half of the frame, dims its emissive brightness by 20%, and holds completely still. The upper half of the frame clears entirely to an empty navy void to facilitate graphic and logo composites in post-production.
+6. CAPTIONING & SAFE ZONES
+Caption Safe Zone: The lower third of the 9:16 frame must remain completely clear of complex subject geometry. This space is strictly reserved for technical captions and metadata readouts.
+Logo Safe Zone: During the Resolve Hold (last 2 seconds), the upper 40% of the frame must be completely clear of any visual elements, leaving a clean, dark navy void for logo placement.
+7. CATEGORY-SPECIFIC LEXICONS & VISUAL MOTIFS
+To ensure variety while keeping the visual identity strictly unified, prompts must use specific, highly curated terminology for different technical topics:
+
+TECH HISTORY
+Aesthetic Profile: Solid-state industrial design meets early computer lab mechanics.
+Visual Motifs: Volumetric retro CRT terminals with curved glass faces, heavy archival tape reels, tactile mechanical keyboard matrix layouts, solid-state switches, and early microchip architectures rendered in glowing matte glass.
+Vocabulary: Archival chassis, vacuum tube matrices, phosphor-coated glass, solid-state terminals, mechanical switchboards, magnetic core storage.
+PROGRAMMING
+Aesthetic Profile: Logic systems represented as massive, layered, multi-dimensional networks.
+Visual Motifs: Cascades of glowing monospaced code blocks arranged in three-dimensional data arrays, geometric data pipelines, volumetric class hierarchies, compiler steps, and glowing logic nodes.
+Vocabulary: Volumetric class nodes, compiler pipelines, array stacks, monospaced buffers, logical execution trees, trace routines.
+WEB DEVELOPMENT
+Aesthetic Profile: Structured viewport frame environments and network protocol visualization.
+Visual Motifs: Stacked browser viewport frames rendered in translucent glass, geometric boxes representing HTML document object models, CSS layout flexbox grids aligning snappily, and glowing lines tracking network requests.
+Vocabulary: Viewport wireframes, structural DOM lattices, network packet lines, responsive grid blocks, layout box hierarchies.
+ARTIFICIAL INTELLIGENCE
+Aesthetic Profile: High-dimensional mathematical structures and neural compute hardware.
+Visual Motifs: Dense, interconnected neural network node spheres, floating high-dimensional vector spaces, layers of compute chip arrays glowing in rhythm, and model weights visualized as fluctuating line thickness on a grid.
+Vocabulary: High-dimensional vectors, compute node lattices, tensor arrays, neural synapse pathways, model weight grids.
+8. NEGATIVE CONSTRAINTS (Strictly Forbidden)
+NO on-screen alphabetical text, letters, numbers, or branding (unless explicitly stylized as decorative, abstracted code syntax lines or terminal buffer readouts).
+NO warm colors or greens (strictly no red, green, orange, or warm yellow. The only warm tone allowed is a pale, low-opacity amber used selectively for archival alerts or indicators).
+NO organic forms, biological elements, or human representations (strictly no hands, faces, eyes, people, foliage, or organic textures).
+NO camera transitions, jumps, cuts, or montages (every 10-second segment must be a single, unbroken shot).
+NO photorealism, metallic chrome, lens flares, or soft dust particles (everything is high-concept matte glass and digital vectors).
